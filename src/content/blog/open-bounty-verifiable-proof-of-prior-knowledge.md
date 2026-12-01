@@ -16,8 +16,6 @@ But this race to find vulnerabilities creates a much less technical problem: **w
 
 In the context of a [bug bounty program](/bounty/), one that we deliberately want to keep open, how can we remain fair and transparent to bug hunters while preserving responsible disclosure and, most importantly, without prematurely revealing vulnerabilities that are still being fixed?
 
-We had an example of this only very recently. Someone who appeared relatively new to the field publicly announced that they had discovered an issue in one of our applications, notably claiming that no fix was yet available. The issue had, in fact, already been fixed before the bounty submission was even made. In that particular case, demonstrating the timeline was relatively straightforward: the project is open source, its Git history is public, and the commit history makes it possible to establish precisely what happened and when.
-
 **But not every case is that simple.**
 
 Sometimes, a discovery can come down to just a few hours. Even though we make every effort to turn Cerberus findings into fixes as quickly as possible, a perfectly legitimate question may arise from a bug hunter:
@@ -82,4 +80,4 @@ Security is a shared responsibility. The researchers challenging our products ar
 
 ---
 
-*By Vincent Bouzon, Ledger Donjon*
+*By Vincent Bouzon and Baptistin Boilot, Ledger Donjon*
