@@ -2,7 +2,7 @@
 title: "Non-Profiled Deep Learning Side-Channel Attack on Masked ML-KEM"
 date: 2026-12-08
 excerpt: "Part 4 of the Ledger Donjon series on side-channel attacks against post-quantum cryptography: a small neural network breaks first-order masked ML-KEM from the raw samples of both shares. No combining function, no clone device."
-draft: true
+draft: false
 ---
 
 
